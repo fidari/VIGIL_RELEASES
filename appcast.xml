@@ -3,13 +3,13 @@
   <channel>
     <title>VIGIL</title>
     <item>
-      <title>1.4.0</title>
-      <pubDate>Fri, 04 Dec 2026 19:53:39 +0000</pubDate>
-      <sparkle:version>14</sparkle:version>
-      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+      <title>1.5.0</title>
+      <pubDate>Mon, 07 Dec 2026 21:42:49 +0000</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/fidari/VIGIL_RELEASES/releases/download/1.4.0/VIGIL.zip"
-                 sparkle:edSignature="AAzRVM2WCXja9F71K5D3Q9zLf8sMaUhwRcLBUtL+gIKMiIhpis55LSBJcHEzn+bl8abQ1I3s2oYqdOczJ+F8DQ==" length="6688839"
+      <enclosure url="https://github.com/fidari/VIGIL_RELEASES/releases/download/1.5.0/VIGIL.zip"
+                 sparkle:edSignature="MNWWFk/Afy2NSryPo5tFsbMu9dhGTkztkk+t3GRG/8JGj8zdU2Xsc2h2qkhS1ptKwvCB1nCR6xGM5e0BmKn9Cw==" length="6702385"
                  type="application/octet-stream" />
     </item>
   </channel>
